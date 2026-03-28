@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8-oracle
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - ${HOST_INSTANCE_DIR:-.}/data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

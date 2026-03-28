@@ -1,0 +1,5 @@
+name: MySQL
+description: MySQL 8 关系型数据库，支持持久化存储
+tags: [database, mysql, sql]
+category: database
+version: "8"

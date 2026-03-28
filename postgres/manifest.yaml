@@ -1,0 +1,5 @@
+name: PostgreSQL
+description: PostgreSQL 16 关系型数据库，支持持久化存储
+tags: [database, postgresql, sql]
+category: database
+version: "16"

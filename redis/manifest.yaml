@@ -1,0 +1,5 @@
+name: Redis
+description: Redis 7 内存缓存与消息队列
+tags: [cache, redis, kv]
+category: cache
+version: "7"
